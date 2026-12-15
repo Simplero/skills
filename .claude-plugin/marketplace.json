@@ -1,16 +1,18 @@
 {
   "name": "simplero-skills",
-  "description": "AI coding agent skills for building on Simplero",
+  "description": "Official Simplero MCP connector and AI skills for building and running your business on Simplero",
   "owner": {
-    "name": "Simplero"
+    "name": "Simplero",
+    "url": "https://simplero.com"
   },
   "plugins": [
     {
-      "name": "simplero-skills",
-      "description": "AI coding agent skills for building on Simplero",
+      "name": "simplero",
+      "description": "Connect to Simplero via MCP (https://mcp.simplero.com/mcp) with workflow skills for /api/v2 account ops, landing pages, course imports, Simplero.Coach, and Company Brains",
       "source": "./",
       "author": {
-        "name": "Simplero"
+        "name": "Simplero",
+        "url": "https://simplero.com"
       }
     }
   ]

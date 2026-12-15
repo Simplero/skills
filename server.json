@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.simplero/mcp",
+  "title": "Simplero",
+  "description": "Official Simplero MCP server. Manage Simplero accounts (products, courses, contacts, purchases, lists, broadcasts, sites) via /api/v2, access personal /api/v2/me/ data (Captures, Macros, time entries), search and write Simplero.Coach sources/wiki/Inbox, read Coach conversations and Simplero Chat, and collaborate in Company Brains.",
+  "websiteUrl": "https://simplero.com",
+  "repository": {
+    "url": "https://github.com/Simplero/skills",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.simplero.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "simplero",
+  "version": "1.0.0",
+  "description": "Connect your AI assistant to Simplero: manage products, courses, contacts, purchases, lists, broadcasts, and landing pages via /api/v2; search and update Simplero.Coach sources, wiki memory, Inbox, and past chats; read Simplero Chat; and collaborate in Company Brains.",
+  "author": {
+    "name": "Simplero",
+    "url": "https://simplero.com",
+    "email": "support@simplero.com"
+  },
+  "homepage": "https://simplero.com",
+  "repository": "https://github.com/Simplero/skills",
+  "license": "MIT",
+  "keywords": [
+    "simplero",
+    "mcp",
+    "courses",
+    "memberships",
+    "landing-pages",
+    "email-marketing",
+    "crm",
+    "knowledge-base",
+    "company-brain",
+    "skills"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": [
+    "./skills/simplero-account-ops",
+    "./skills/simplero-coach-knowledge",
+    "./skills/simplero-brain",
+    "./skills/simplero-page",
+    "./skills/import-course"
+  ]
+}
