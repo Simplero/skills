@@ -8,8 +8,17 @@
   "plugins": [
     {
       "name": "simplero",
-      "description": "Connect to Simplero via MCP (https://mcp.simplero.com/mcp) with workflow skills for /api/v2 account ops, landing pages, course imports, Simplero.Coach, and Company Brains",
+      "description": "Connect to Simplero via MCP (https://mcp.simplero.com/mcp) with workflow skills for /api/v2 account ops, Simplero.Coach, and Company Brains. Simplero's built-in skills for landing pages, funnels, automations, and bots load through the connector.",
       "source": "./",
+      "author": {
+        "name": "Simplero",
+        "url": "https://simplero.com"
+      }
+    },
+    {
+      "name": "simplero-extras",
+      "description": "Extra skills that use a Simplero account API key: build landing pages and import courses from other platforms (Kajabi, Teachable, Skool, and more).",
+      "source": "./extras",
       "author": {
         "name": "Simplero",
         "url": "https://simplero.com"

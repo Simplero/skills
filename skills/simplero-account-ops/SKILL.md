@@ -21,7 +21,16 @@ Always inspect the live schema before calling an unfamiliar endpoint — never g
 5. **Expand referenced schemas** with `api--interface--describe_ref` for any `$ref` types or enum values you need.
 6. **Run the call** with `api--interface--get` (reads), `api--interface--write` (`POST`/`PATCH`/`PUT`), or `api--interface--delete` (`DELETE`), substituting real IDs into `path` (e.g. `/api/v2/courses/42`, never `:id`).
 
-If Simplero provides a specialized built-in skill for the task (e.g. landing pages), load it via `skills--read`.
+Simplero has built-in skills for building things. Before you build one of these, load the matching skill with `skills--read` and follow it:
+
+- Landing page: `landing-pages:build` (page copy for funnels: `landing-pages:funnel-copy`)
+- Page on a membership site: `pages:build`
+- Funnel: `funnels:build`
+- Automation: `automations:build`
+- Bot: one of the `bots:build:*` skills
+- Template: `templates:build`
+
+The `skills--read` tool lists every built-in skill. They work through this connection, so never ask the user for an API key.
 
 ## Simplero Vocabulary & Conventions
 

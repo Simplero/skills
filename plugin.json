@@ -26,8 +26,6 @@
   "skills": [
     "./skills/simplero-account-ops",
     "./skills/simplero-coach-knowledge",
-    "./skills/simplero-brain",
-    "./skills/simplero-page",
-    "./skills/import-course"
+    "./skills/simplero-brain"
   ]
 }
