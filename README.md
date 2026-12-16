@@ -45,6 +45,12 @@ Works with **Perplexity Computer**, **Claude** (claude.ai, Cowork, Claude Deskto
 Install the plugin bundle (loads `.mcp.json` and all skills automatically):
 
 ```bash
+/plugin install simplero --marketplace Simplero/skills
+```
+
+On older Claude Code versions, add the marketplace first:
+
+```bash
 claude plugin marketplace add simplero/skills
 claude plugin install simplero
 ```

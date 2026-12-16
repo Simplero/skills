@@ -22,5 +22,6 @@
     "company-brain",
     "skills"
   ],
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://simplero.com/privacy-policy"
 }
