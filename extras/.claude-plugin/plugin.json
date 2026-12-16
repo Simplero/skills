@@ -1,0 +1,15 @@
+{
+  "name": "simplero-extras",
+  "version": "1.0.0",
+  "description": "Extra Simplero skills that call the Simplero API with an account API key instead of the Simplero MCP connector: build landing pages (simplero-page) and import courses from other platforms (import-course). For direct installs; not part of the directory listings.",
+  "author": {
+    "name": "Simplero",
+    "url": "https://simplero.com",
+    "email": "support@simplero.com"
+  },
+  "homepage": "https://simplero.com",
+  "repository": "https://github.com/Simplero/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://simplero.com/privacy-policy",
+  "keywords": ["simplero", "landing-pages", "course-import"]
+}

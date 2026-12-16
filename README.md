@@ -19,8 +19,21 @@ Works with **Perplexity Computer**, **Claude** (claude.ai, Cowork, Claude Deskto
 | `simplero-account-ops` | [`skills/simplero-account-ops/SKILL.md`](skills/simplero-account-ops/SKILL.md) | Discover and run `/api/v2` account operations (products, courses, contacts, purchases, lists, broadcasts, sites) and `/api/v2/me/` personal endpoints safely |
 | `simplero-coach-knowledge` | [`skills/simplero-coach-knowledge/SKILL.md`](skills/simplero-coach-knowledge/SKILL.md) | Search, read, and update Simplero.Coach sources, wiki memory, Inbox items, past Coach conversations, and Simplero Chat history |
 | `simplero-brain` | [`skills/simplero-brain/SKILL.md`](skills/simplero-brain/SKILL.md) | Navigate, search, read, edit (with optimistic versioning), and ingest sources into Personal, Project, and Account Brains |
-| `simplero-page` | [`skills/simplero-page/SKILL.md`](skills/simplero-page/SKILL.md) | Build and manage landing pages on Simplero via the API |
-| `import-course` | [`skills/import-course/SKILL.md`](skills/import-course/SKILL.md) | Import courses from any platform (Kajabi, Skool, Teachable, etc.) into Simplero |
+
+The MCP connector also brings Simplero's built-in skills for building landing pages, site pages, funnels, automations, bots, and templates. Your AI loads them with the `skills--read` tool, so they need no install and stay up to date.
+
+### Extras (API key)
+
+The `simplero-extras` plugin in [`extras/`](extras/) has two skills that call the Simplero API with an account API key instead of the MCP connector. They are not part of the directory listings. Install them only if you work with an API key, for example in a script or a headless agent.
+
+| Skill | Folder | Description |
+|-------|--------|-------------|
+| `simplero-page` | [`extras/skills/simplero-page/SKILL.md`](extras/skills/simplero-page/SKILL.md) | Build and manage landing pages on Simplero via the API |
+| `import-course` | [`extras/skills/import-course/SKILL.md`](extras/skills/import-course/SKILL.md) | Import courses from any platform (Kajabi, Skool, Teachable, etc.) into Simplero |
+
+```bash
+/plugin install simplero-extras --marketplace Simplero/skills
+```
 
 ## Installation
 
@@ -141,6 +154,11 @@ server.json               # Official MCP Registry manifest (com.simplero/mcp)
 skills/
 └── <skill-name>/
     └── SKILL.md          # Skill definition with frontmatter + instructions
+extras/                   # simplero-extras plugin: API-key skills, not in the directory listings
+├── .claude-plugin/
+│   └── plugin.json
+└── skills/
+    └── <skill-name>/SKILL.md
 ```
 
 ## Contributing
@@ -149,7 +167,7 @@ To add a new skill:
 
 1. Create a new directory under `skills/` with your skill name (kebab-case)
 2. Add a `SKILL.md` with frontmatter and instructions
-3. Add it to `plugin.json` and the table above
+3. Add it to `plugin.json` and the table above. A skill that needs an API key or other credentials goes in `extras/skills/` instead
 4. Open a pull request
 
 ## Links & Support
