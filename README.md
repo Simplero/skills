@@ -10,7 +10,6 @@ Works with **Perplexity Computer**, **Claude** (claude.ai, Cowork, Claude Deskto
 - **Work with your personal Simplero data (`/api/v2/me/`)** — Access your Captures, Simplero Macros, time entries, and Coach data even if you do not administer a business account.
 - **Search and grow your Simplero.Coach knowledge base** — Read, search, create, and update Coach sources and wiki articles; save to and search your Coach Inbox; search and read past Coach conversations.
 - **Read Simplero Chat (`simplero.chat`)** — List, search, and read your direct messages, group chats, and customer chats (read-only).
-- **Collaborate in Company Brains** — Browse folder trees, catch up on recent changes, search articles and sources, read and write wiki pages with version safety, and ingest raw URLs or notes.
 
 ## Available Skills
 
@@ -18,7 +17,6 @@ Works with **Perplexity Computer**, **Claude** (claude.ai, Cowork, Claude Deskto
 |-------|--------|-------------|
 | `simplero-account-ops` | [`skills/simplero-account-ops/SKILL.md`](skills/simplero-account-ops/SKILL.md) | Discover and run `/api/v2` account operations (products, courses, contacts, purchases, lists, broadcasts, sites) and `/api/v2/me/` personal endpoints safely |
 | `simplero-coach-knowledge` | [`skills/simplero-coach-knowledge/SKILL.md`](skills/simplero-coach-knowledge/SKILL.md) | Search, read, and update Simplero.Coach sources, wiki memory, Inbox items, past Coach conversations, and Simplero Chat history |
-| `simplero-brain` | [`skills/simplero-brain/SKILL.md`](skills/simplero-brain/SKILL.md) | Navigate, search, read, edit (with optimistic versioning), and ingest sources into Personal, Project, and Account Brains |
 
 The MCP connector also brings Simplero's built-in skills for building landing pages, site pages, funnels, automations, bots, and templates. Your AI loads them with the `skills--read` tool, so they need no install and stay up to date.
 
@@ -125,22 +123,13 @@ git clone https://github.com/Simplero/skills.git ~/.simplero-skills
 
 Each skill lives in its own directory under `skills/<skill-name>/SKILL.md` with YAML frontmatter and instructions.
 
-### Connecting to a Single Company Brain (Optional)
-
-To pin any MCP client to one specific Brain (exposing only `brain--*` tools plus that Brain's custom instructions), replace the server URL with:
-
-```text
-https://mcp.simplero.com/mcp/brains/<handle>
-```
-
-Examples: `personal`, `myaccount/company`, or `project:12`.
-
 ## Authentication & Security
 
 - **OAuth 2.1 with PKCE (`S256`)** via `https://secure.simplero.com` (`mcp` scope).
 - Supports **RFC 9728** Protected Resource Metadata (`https://mcp.simplero.com/.well-known/oauth-protected-resource`), **RFC 8414** Authorization Server Metadata (`https://secure.simplero.com/.well-known/oauth-authorization-server`), and **RFC 7591** Dynamic Client Registration (`https://secure.simplero.com/oauth/register`).
 - Enforces every Simplero account permission, admin role boundary, and two-factor authentication (2FA) policy.
-- Risky writes (sending emails or broadcasts, refunds, cancellations, live price edits, deletes) pause with `needs_approval` until you explicitly confirm.
+- Risky writes (sending emails or broadcasts, cancellations, live price edits, deletes) pause with `needs_approval` until you explicitly confirm.
+- Charging a card, issuing a refund and sending a payout aren't available through the connector. Do those in Simplero.
 
 ## Repository Structure
 

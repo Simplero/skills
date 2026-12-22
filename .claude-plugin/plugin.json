@@ -1,7 +1,7 @@
 {
   "name": "simplero",
   "version": "1.0.0",
-  "description": "Connect Claude to Simplero: manage products, courses, contacts, purchases, lists, broadcasts, and landing pages via /api/v2; search and update Simplero.Coach sources, wiki memory, Inbox, and past chats; read Simplero Chat; and collaborate in Company Brains.",
+  "description": "Connect Claude to Simplero: manage products, courses, contacts, purchases, lists, broadcasts, and landing pages via /api/v2; search and update Simplero.Coach sources, wiki memory, Inbox, and past chats; and read Simplero Chat.",
   "author": {
     "name": "Simplero",
     "url": "https://simplero.com",
@@ -19,7 +19,6 @@
     "email-marketing",
     "crm",
     "knowledge-base",
-    "company-brain",
     "skills"
   ],
   "mcpServers": "./.mcp.json",
