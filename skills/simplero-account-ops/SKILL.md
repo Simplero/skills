@@ -55,10 +55,12 @@ Paths starting with `/api/v2/me/` access the signed-in user's personal data (Cap
 
 ## Safe Writes & Confirmation Protocol
 
-Risky writes — sending broadcasts or emails, issuing refunds or canceling subscriptions, changing live prices, deleting records, bulk edits, or anything affecting buyers/members right now — require explicit user approval:
+Risky writes — sending broadcasts or emails, canceling subscriptions, changing live prices, deleting records, bulk edits, or anything affecting buyers/members right now — require explicit user approval:
 
 1. Pass `confirm: true` with a plain-English `summary` stating exact changes (`old -> new`) and who/how many records are affected.
 2. Simplero also automatically intercepts high-risk writes and returns `status: "needs_approval"` without executing them.
 3. Show the exact proposed change to the user and ask for confirmation. Never claim a change is done while it is awaiting approval.
 4. Only after the user says yes, re-run the exact same `api--interface--write` or `api--interface--delete` call with `confirmed: true`.
 5. For newsletters/broadcasts, state a scheduled send time only when `deliver_at` is actually passed in the request.
+
+Charging a card, issuing a refund and sending a payout aren't available through this connection: Simplero refuses those calls, even after approval. Tell the user to do them in Simplero.
